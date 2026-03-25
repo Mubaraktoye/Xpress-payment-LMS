@@ -1,0 +1,6 @@
+Username,PasswordHash,Email,FirstName,LastName,RoleName,RegistrationDate
+adminuser,passwordhash123,admin@example.com,Admin,User,Admin,2024-01-01
+instructor1,passwordhash456,inst1@example.com,John,Doe,Instructor,2024-01-05
+student1,passwordhash789,stud1@example.com,Jane,Smith,Student,2024-01-10
+instructor2,passwordhashabc,inst2@example.com,Peter,Jones,Instructor,2024-01-15
+student2,passwordhashdef,stud2@example.com,Alice,Brown,Student,2024-01-20

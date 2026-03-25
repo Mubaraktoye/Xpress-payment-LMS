@@ -1,0 +1,56 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xpress payment LMS", "Xpress payment LMS\Xpress payment LMS.csproj", "{B4BC565B-9AA9-404B-ACD4-772DDD957005}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Xpress payment LMS.DataSeeder", "Xpress payment LMS.DataSeeder", "{739966CD-5352-9271-B685-2A097A24E6E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Xpress_payment_LMS.DataSeeder", "Xpress payment LMS.DataSeeder\Xpress_payment_LMS.DataSeeder.csproj", "{024A6B30-45FE-42CE-835E-9C243108F59A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Debug|x64.Build.0 = Debug|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Debug|x86.Build.0 = Debug|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Release|x64.ActiveCfg = Release|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Release|x64.Build.0 = Release|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Release|x86.ActiveCfg = Release|Any CPU
+		{B4BC565B-9AA9-404B-ACD4-772DDD957005}.Release|x86.Build.0 = Release|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Debug|x64.Build.0 = Debug|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Debug|x86.Build.0 = Debug|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Release|x64.ActiveCfg = Release|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Release|x64.Build.0 = Release|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Release|x86.ActiveCfg = Release|Any CPU
+		{024A6B30-45FE-42CE-835E-9C243108F59A}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{024A6B30-45FE-42CE-835E-9C243108F59A} = {739966CD-5352-9271-B685-2A097A24E6E3}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8CD7924B-9510-49A4-8415-9095DF58A219}
+	EndGlobalSection
+EndGlobal

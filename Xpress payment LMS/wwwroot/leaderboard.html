@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leaderboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        h1 { color: #333; text-align: center; margin-bottom: 30px; }
+        h2 { color: #555; border-bottom: 1px solid #eee; padding-bottom: 10px; margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background-color: #e9e9e9; color: #333; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        .loading { text-align: center; padding: 20px; color: #777; }
+        .error { text-align: center; padding: 20px; color: red; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>XPRESS-LEARN Leaderboard</h1>
+        <div id="leaderboard-content">
+            <p class="loading">Loading leaderboard data...</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const leaderboardContent = document.getElementById('leaderboard-content');
+
+            try {
+                const response = await fetch('/api/Analytics/leaderboard');
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                const data = await response.json();
+
+                if (data.length === 0) {
+                    leaderboardContent.innerHTML = '<p class="loading">No leaderboard data available.</p>';
+                    return;
+                }
+
+                // Group data by CategoryName
+                const groupedData = data.reduce((acc, entry) => {
+                    const category = entry.categoryName;
+                    if (!acc[category]) {
+                        acc[category] = [];
+                    }
+                    acc[category].push(entry);
+                    return acc;
+                }, {});
+
+                let html = '';
+                for (const category in groupedData) {
+                    html += `<h2>Category: ${category}</h2>`;
+                    html += '<table>';
+                    html += '<thead><tr><th>Rank</th><th>User</th><th>Course</th><th>Score</th><th>Date</th></tr></thead>';
+                    html += '<tbody>';
+                    groupedData[category].forEach(entry => {
+                        html += `
+                            <tr>
+                                <td>${entry.ranking}</td>
+                                <td>${entry.firstName} ${entry.lastName} (${entry.username})</td>
+                                <td>${entry.courseTitle}</td>
+                                <td>${entry.score}</td>
+                                <td>${new Date(entry.attemptDate).toLocaleDateString()}</td>
+                            </tr>
+                        `;
+                    });
+                    html += '</tbody></table>';
+                }
+                leaderboardContent.innerHTML = html;
+
+            } catch (error) {
+                console.error('Failed to fetch leaderboard data:', error);
+                leaderboardContent.innerHTML = `<p class="error">Error loading leaderboard: ${error.message}</p>`;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+CourseTitle,Description,InstructorUsername,CategoryName,ThumbnailPath,ResourceFilePath,CreationDate
+Introduction to C#,"Learn the basics of C# programming language.",instructor1,Programming,/images/thumbnails/csharp.jpg,/resources/csharp_intro.pdf,2024-02-01
+Web Design Fundamentals,"Master HTML, CSS, and basic JavaScript.",instructor1,Design,/images/thumbnails/webdesign.jpg,/resources/webdesign_fundamentals.pdf,2024-02-05
+Digital Marketing Strategy,"Strategies for online marketing success.",instructor2,Marketing,/images/thumbnails/digitalmarketing.jpg,/resources/digitalmarketing_strategy.pdf,2024-02-10
+Photography Basics,"Learn to capture stunning photos.",instructor2,Photography,/images/thumbnails/photography.jpg,/resources/photography_basics.pdf,2024-02-15
