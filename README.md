@@ -69,7 +69,7 @@ After setting up the database and running the main application (to ensure the da
     ```bash
     dotnet run
     ```
-    This will execute the `Xpress_payment_LMS.DataSeeder` console application, which reads from the CSV files located in `Xpress payment LMS/Data` and populates your `XpressLearnDB` database using the defined stored procedures. You will see console output indicating the seeding progress.
+    This will execute the `Xpress_payment_LMS.DataSeeder` console application, which reads from the CSV files located in `Xpress payment LMS/Data` and populates your `XpressLearnDB` database using the defined stored procedures. You will see console output indicating the seeding progress. Note: make sure you get the relative path right or better still, use absolute path for the appsettings.json
 
     *Note: The CSV files in `Xpress payment LMS/Data` are placeholders for the actual Mockaroo generated data. For a larger dataset, you would replace these files with your Mockaroo outputs.*
 
@@ -90,6 +90,7 @@ After the main application is running and data has been seeded, you can view the
 `https://localhost:XXXX/leaderboard.html` (replace `XXXX` with your application's port, typically shown in the console output or browser address bar from Swagger).
 
 ## Future Enhancements
+this is basic implementation of the task due to timeframe. but ofcourse enhancements can be achived.
 *   User authentication and authorization (e.g., JWT).
 *   Frontend development for all features (e.g., React, Angular, Blazor).
 *   Additional CRUD operations for Courses, Users, Categories, and Attempts.
